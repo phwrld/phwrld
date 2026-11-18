@@ -1,86 +1,87 @@
-<h1 data-importer="text" align="left"></h1>
 
-###
+<h1 align="center">Hi, I'm PH 👋</h1>
 
-<h1 data-importer="text" align="center">Sejam bem-vindos ao meu perfil!</h1>
+<h3 align="center">Cybersecurity Student | Offensive Security | Pentesting</h3>
 
-###
-#  PH | Cybersecurity & Software Development
-
-### 🔐 Future Pentester | Red Team Enthusiast | Systems Development Student
-
-Olá! Bem-vindo ao meu GitHub!
-
-Sou estudante de **Desenvolvimento de Sistemas no SENAI**, apaixonado por tecnologia, programação e segurança da informação.
-
-Atualmente, estou direcionando meus estudos para **Cybersecurity**, principalmente **Ethical Hacking, Penetration Testing (Pentest) e Red Team**.
-
-Utilizo este GitHub para compartilhar meus projetos, laboratórios práticos e minha evolução como desenvolvedor e futuro profissional de segurança ofensiva.
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Offensive%20Security-red?style=for-the-badge&logo=kalilinux&logoColor=white">
+  <img src="https://img.shields.io/badge/Status-Learning-blue?style=for-the-badge">
+</p>
 
 ---
 
-## 🎯 Áreas de interesse
+## About Me
 
--  **Red Team & Offensive Security**
--  **Penetration Testing**
--  **Network Security & Reconnaissance**
--  **Linux & Cybersecurity Tools**
--  **Python for Security Automation**
--  **Software Development**
+- Cybersecurity student focused on **Offensive Security and Pentesting**.
+- Studying network fundamentals through **Cisco CCNA**.
+- Practicing penetration testing through **TryHackMe**.
+- Learning vulnerability identification, exploitation and security analysis.
+- Interested in Red Team operations and ethical hacking.
 
-## 🛡️ Conhecimentos em Cybersecurity
+---
 
-Atualmente, estou desenvolvendo conhecimentos em:
+## Tools & Environments
 
-**Redes e protocolos**
-- TCP/IP, UDP, HTTP/HTTPS
-- DNS, DHCP, ARP, ICMP e NAT
-- Modelo OSI e fundamentos de roteamento
-- Análise de tráfego e comunicação entre dispositivos
+<p align="left">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white">
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white">
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white">
+  <img src="https://img.shields.io/badge/Gobuster-222222?style=for-the-badge">
+  <img src="https://img.shields.io/badge/SQLmap-4479A1?style=for-the-badge">
+</p>
 
-**Reconhecimento e Pentest**
-- Active & Passive Reconnaissance
-- Host Discovery e Port Scanning
-- TCP SYN, Connect, ACK e UDP Scanning
-- Service & OS Detection
-- Fundamentos de firewalls e IDS/IPS
-- Introdução a técnicas de evasão e análise de tráfego
+## Security Fundamentals
 
-**Ferramentas e ambientes**
+- Vulnerability Assessment and CVSS
+- Network Security
+- Cryptography and TLS Fundamentals
+- SOC and Red Team Concepts
+- Ethical Hacking
+- Web Application Security
+- Reconnaissance and Enumeration
 
-- ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-- ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
-- ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kali-linux&logoColor=white)
+## Programming Languages
 
-**Fundamentos de segurança**
-- Vulnerabilidades e classificação CVSS
-- Segurança de redes
-- Fundamentos de criptografia e TLS
-- Conceitos de SOC e Red Team
-- Ethical Hacking e boas práticas de segurança
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white">
+</p>
 
-**Linguagens de Progamação**
+## Learning Platforms
 
-- ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-- ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-- ![CSS](https://img.shields.io/badge/CSS-563d7c?&style=flat&logo=css3&logoColor=white)
-- ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-- ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?&style=flat&logo=kotlin&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white">
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
+</p>
 
+## Projects
 
-**Contatos e Redes Sociais**
+- **NetSentinel** — Network Reconnaissance & Security Analysis Tool.
+- **CTF Writeups** — Practical penetration testing challenges and vulnerability documentation.
 
-- <div data-importer="socials" align="center">
-  <a href="https://www.instagram.com/pdrinyo" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="instagram logo"  />
+## Contact & Social Media
+
+<p align="left">
+  <a href="https://github.com/phwrld">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
-  - <a href="peohenriqueguedes@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="gmail logo"  />
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
-</div>
+</p>
 
-###
+---
 
-<img data-importer="image" align="right" height="580" src="https://static.imasters.com.br/wp-content/uploads/2015/11/7_Navegando.gif"  />
+<p align="center">
+  <i>"Think like an attacker. Defend like a professional."</i>
+</p>
 
-###
+<p align="center">
+  <sub>Be curious. Stay sharp. Hack ethically.</sub>
+</p>
